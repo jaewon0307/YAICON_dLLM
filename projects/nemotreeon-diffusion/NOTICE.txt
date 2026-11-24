@@ -1,0 +1,24 @@
+NemoTreeon Diffusion reproduction research prototype.
+
+Licensed by NVIDIA Corporation under the NVIDIA Open Model License.
+
+This package contains research modifications and source-derived transition tables
+using NVIDIA Nemotron-Labs-Diffusion. The supplied base model and draft adapter
+are downloaded separately at the recorded revision.
+
+NVIDIA upstream source/model terms and attribution are retained in
+licenses/NVIDIA_UPSTREAM_LICENSE.txt. See those original terms for upstream
+source code, model weights and derived artifacts. No blanket replacement license
+is asserted for the research package. Evaluation questions are public benchmark
+material from openai/gsm8k and HuggingFaceH4/MATH-500, plus the recorded original
+MATH-test subset. Source revisions are recorded under provenance/. The GSM8K
+and original MATH project MIT notices are retained under licenses/.
+Sources: https://huggingface.co/datasets/openai/gsm8k
+https://huggingface.co/datasets/HuggingFaceH4/MATH-500
+https://github.com/hendrycks/math
+
+The package preserves original records and unfavorable outcomes. The portable
+runner changes paths and orchestration, not the eight frozen decoder modules.
+Generation times are hardware/controller dependent. Functional smoke runs are
+not empirical performance confirmation. NemoTreeon Diffusion and tree verification are research
+prototypes; firstness, SOTA and universal quality preservation are not claimed.

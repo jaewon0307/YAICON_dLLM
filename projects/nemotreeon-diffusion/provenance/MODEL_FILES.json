@@ -1,0 +1,59 @@
+{
+  "model_id": "nvidia/Nemotron-Labs-Diffusion-8B",
+  "revision": "16c67f0560b912e93e0cabb6e0c4f5c3086d95fc",
+  "files": {
+    "README.md": {
+      "bytes": 7996,
+      "sha256": "b3876aa9f7cb3434f0b1187ab3e83a1d57ce2dfba9bc16dcc17c0e28d9bdac44"
+    },
+    "chat_template.jinja": {
+      "bytes": 10498,
+      "sha256": "24901e3846b530e3ed20436b26ea1cd7b3768ab2b2645e31c47df1413ab289dc"
+    },
+    "config.json": {
+      "bytes": 1320,
+      "sha256": "87d98d513c1fc61e4ffed0b51d08862aaec9123833127b0a0ab63145a9a2316e"
+    },
+    "configuration_nemotron_labs_diffusion.py": {
+      "bytes": 8268,
+      "sha256": "2b18216e1b4e0d89b728c1c871744088a28004564f99009809294b39ec677b57"
+    },
+    "generation_config.json": {
+      "bytes": 133,
+      "sha256": "c400f11f0da87584559a2d375c997b79bddfcde336b4085c626c1921ae7dfb6e"
+    },
+    "linear_spec_lora/adapter_config.json": {
+      "bytes": 871,
+      "sha256": "2e9a72d47d4ae4f70ab624cca17ef41161ddd6ad0e72204817a3fcdca7297b34"
+    },
+    "linear_spec_lora/adapter_model.safetensors": {
+      "bytes": 142615768,
+      "sha256": "5893f4aec2f43bd0ea065776a269f5f7b70c52db52be3270686349a78e824908"
+    },
+    "model.safetensors": {
+      "bytes": 16979144720,
+      "sha256": "14de6f8fee56e551a397b692f962bd5acb108e9f86cf86413de15326f3359384"
+    },
+    "modeling_ministral.py": {
+      "bytes": 20497,
+      "sha256": "021afd8a72e23c5bf3a309f9dc5f0a7771db2424c148be5ce2a2737bf4cb7d65"
+    },
+    "modeling_nemotron_labs_diffusion.py": {
+      "bytes": 36286,
+      "sha256": "29d73c5709e90e3be3c7e537edb61a84fbb3dc1c286b1eaed42d899a3a4e4760"
+    },
+    "special_tokens_map.json": {
+      "bytes": 420,
+      "sha256": "e3a4f63da745f02317a45e00e6476c17fc66ac41faf14bb1b0be1f3211b0ca53"
+    },
+    "tokenizer.json": {
+      "bytes": 17077484,
+      "sha256": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7"
+    },
+    "tokenizer_config.json": {
+      "bytes": 177180,
+      "sha256": "50d5c40a1e06a86e8d0fc2d4c6a9bf73ed0ffca7bdad3c9b42cedca48baa25dc"
+    }
+  },
+  "weights_included": false
+}

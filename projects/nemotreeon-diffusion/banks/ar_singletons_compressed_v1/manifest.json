@@ -1,0 +1,68 @@
+{
+  "source_bank_sha256": "32c3c238b37ca2637e01d1a6640aaac13dc7ce1693a3a8430a70b1a324393520",
+  "elapsed_seconds": 4.5424901731312275,
+  "torch_tf32_matmul_enabled": false,
+  "fit_data": "All vocabulary singleton activations only; no prompts or labels",
+  "ranks": [
+    {
+      "rank": 64,
+      "table_dtype": "fp16",
+      "table_bytes": 33554432,
+      "feature_variance_explained": 0.9971601366996765,
+      "random_triple_rmse": 0.13175202906131744,
+      "random_triple_abs_error_median": 0.06699848175048828,
+      "random_triple_abs_error_p95": 0.22950926423072815,
+      "random_triple_r2": 0.9977403879165649,
+      "scope": "Fixed random token triples; not actual branch ranking/TPF quality",
+      "sha256": "9aa10e2fa89db40ae20c6eb6a8e2e1476ec37ac7a4a3dc5bb50d507a88dedb0b"
+    },
+    {
+      "rank": 128,
+      "table_dtype": "fp16",
+      "table_bytes": 67108864,
+      "feature_variance_explained": 0.9980678558349609,
+      "random_triple_rmse": 0.08664469420909882,
+      "random_triple_abs_error_median": 0.04190707206726074,
+      "random_triple_abs_error_p95": 0.13767927885055542,
+      "random_triple_r2": 0.9990227222442627,
+      "scope": "Fixed random token triples; not actual branch ranking/TPF quality",
+      "sha256": "c170a1e3214ca5f3328867c2e4627e9c648852681daee234e30c7c8c5be94b58"
+    },
+    {
+      "rank": 256,
+      "table_dtype": "fp16",
+      "table_bytes": 134217728,
+      "feature_variance_explained": 0.9986925721168518,
+      "random_triple_rmse": 0.06425071507692337,
+      "random_triple_abs_error_median": 0.03400921821594238,
+      "random_triple_abs_error_p95": 0.1109989583492279,
+      "random_triple_r2": 0.9994626045227051,
+      "scope": "Fixed random token triples; not actual branch ranking/TPF quality",
+      "sha256": "fe13f5db6cb027ba3223355b94eab9410e304ea139d57c75ac1b3f46980783cf"
+    },
+    {
+      "rank": 512,
+      "table_dtype": "fp16",
+      "table_bytes": 268435456,
+      "feature_variance_explained": 0.9991811513900757,
+      "random_triple_rmse": 0.049430400133132935,
+      "random_triple_abs_error_median": 0.02758657932281494,
+      "random_triple_abs_error_p95": 0.0912967324256897,
+      "random_triple_r2": 0.9996819496154785,
+      "scope": "Fixed random token triples; not actual branch ranking/TPF quality",
+      "sha256": "85ae9829439b6f28883d743a57b926d3b44fc2e1ae72e4aa526865d1ce788d5c"
+    },
+    {
+      "rank": 1024,
+      "table_dtype": "fp16",
+      "table_bytes": 536870912,
+      "feature_variance_explained": 0.9995384812355042,
+      "random_triple_rmse": 0.035785455256700516,
+      "random_triple_abs_error_median": 0.02074146270751953,
+      "random_triple_abs_error_p95": 0.06963017582893372,
+      "random_triple_r2": 0.9998332858085632,
+      "scope": "Fixed random token triples; not actual branch ranking/TPF quality",
+      "sha256": "027c71d8cdbfe62fc9ea9c53ad7283588234a460f0b52bae2f451f3dcdfb13f0"
+    }
+  ]
+}

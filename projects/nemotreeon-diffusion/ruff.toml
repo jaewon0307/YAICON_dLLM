@@ -1,0 +1,10 @@
+extend = "../../ruff.toml"
+target-version = "py311"
+force-exclude = true
+# Preserve the frozen runtime hashes and original upstream evaluator.
+extend-exclude = ["runtime", "upstream"]
+
+[lint.per-file-ignores]
+# These are private CLI entrypoints and helpers, rather than library APIs.
+"scripts/*.py" = ["D101", "D103"]
+"analysis/*.py" = ["D103"]

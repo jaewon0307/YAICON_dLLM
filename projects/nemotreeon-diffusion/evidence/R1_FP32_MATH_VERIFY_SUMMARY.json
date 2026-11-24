@@ -1,0 +1,42 @@
+[
+  {
+    "config": "corpusfree_ratio128",
+    "prompts": 384,
+    "complete_correct": 346,
+    "correct": 350,
+    "eos": 357,
+    "gold_parse_failures": 0,
+    "answer_parse_failures": 0,
+    "errors": 0
+  },
+  {
+    "config": "count_bigram1024",
+    "prompts": 384,
+    "complete_correct": 346,
+    "correct": 350,
+    "eos": 357,
+    "gold_parse_failures": 0,
+    "answer_parse_failures": 0,
+    "errors": 0
+  },
+  {
+    "config": "human_full_order2",
+    "prompts": 384,
+    "complete_correct": 346,
+    "correct": 350,
+    "eos": 357,
+    "gold_parse_failures": 0,
+    "answer_parse_failures": 0,
+    "errors": 0
+  },
+  {
+    "config": "lazy128_h64_k8",
+    "prompts": 384,
+    "complete_correct": 346,
+    "correct": 350,
+    "eos": 357,
+    "gold_parse_failures": 0,
+    "answer_parse_failures": 0,
+    "errors": 0
+  }
+]

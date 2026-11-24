@@ -1,0 +1,42 @@
+{
+  "runtime/baseline.py": {
+    "original": "campaign_20261122_10h/src/baseline.py",
+    "sha256": "cf8415b16986aae990b25a486010cbc603333824dcefd627039c344af0f653dd",
+    "change": "None; byte-for-byte frozen decoder"
+  },
+  "runtime/joint_v1.py": {
+    "original": "campaign_20261122_10h/src/joint_v1.py",
+    "sha256": "3f8efb9f11fa714a99727bb6926900f85c8f7c47602eb118cb6de3a4fc1b1d90",
+    "change": "None; byte-for-byte frozen decoder"
+  },
+  "runtime/tree_v2.py": {
+    "original": "campaign_20261122_10h/src/tree_v2.py",
+    "sha256": "4168f0fb6f48bb82e17a2067be15c0aca480a0896b20b18b4ff3f3154437d166",
+    "change": "None; byte-for-byte frozen decoder"
+  },
+  "runtime/tree_reference_v1.py": {
+    "original": "campaign_20261122_10h/src/tree_reference_v1.py",
+    "sha256": "2183937f494b93174d076fca8ec027286fbf1bd73ec3c66e56b23fdebb332382",
+    "change": "None; byte-for-byte frozen decoder"
+  },
+  "runtime/singleton_compressed_v1.py": {
+    "original": "campaign_20261122_10h/src/singleton_compressed_v1.py",
+    "sha256": "f23d18001bc0fe204816bd637d031a1d1049da6daefb8b7d1584196c64cc2924",
+    "change": "None; byte-for-byte frozen decoder"
+  },
+  "runtime/singleton_compressed_fast_v1.py": {
+    "original": "campaign_20261122_10h/src/singleton_compressed_fast_v1.py",
+    "sha256": "989a26dcbf97423a30944ee60b920ba56c96ed9ea2bb8528e42ee6f7a460013a",
+    "change": "None; byte-for-byte frozen decoder"
+  },
+  "runtime/corpusfree_only_registry_v1.py": {
+    "original": "campaign_20261122_10h/src/corpusfree_only_registry_v1.py",
+    "sha256": "ef9168569b2f0fce9337d74de223c83ec0a1a122bc490f43231748c2c83a8138",
+    "change": "None; byte-for-byte frozen decoder"
+  },
+  "runtime/fp32_head.py": {
+    "original": "campaign_20261122_10h/src/fp32_head.py",
+    "sha256": "9d4bd669152c2c4f4643ada74f32e9f462229a527254ea4944b599150c7e421f",
+    "change": "None; byte-for-byte frozen decoder"
+  }
+}

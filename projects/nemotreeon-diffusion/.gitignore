@@ -1,0 +1,17 @@
+/.cache/
+/.ruff_cache/
+/.config/
+/.data/
+/.state/
+/.tmp/
+/.venv/
+/models/
+/results/
+/rebuilt-bank/
+__pycache__/
+
+# Only the precomputed reference bank and frozen evaluation cohorts are versioned.
+!/banks/ar_singletons_compressed_v1/rank128.pt
+!/banks/ar_normalizers_v1/normalizers.pt
+!/datasets/c2.jsonl
+!/datasets/r1.jsonl

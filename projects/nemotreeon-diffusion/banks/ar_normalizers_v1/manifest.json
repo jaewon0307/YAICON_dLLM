@@ -1,0 +1,8 @@
+{
+  "source_bank_sha256": "32c3c238b37ca2637e01d1a6640aaac13dc7ce1693a3a8430a70b1a324393520",
+  "operand_dtype": "bf16",
+  "accumulation_and_output": "fp32",
+  "elapsed_seconds": 1.0462580472230911,
+  "scope": "Frozen singleton scores normalised over all131072 vocabulary entries; no fitting or training",
+  "sha256": "267af68af82e76ce5c2f501a6d0645cef103d19365ec91a967de5c6a2e777f32"
+}

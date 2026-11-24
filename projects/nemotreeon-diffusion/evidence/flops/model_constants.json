@@ -1,0 +1,7 @@
+{
+  "backbone_flops_per_new_position": 14831058944,
+  "lora_flops_per_draft_position": 71303168,
+  "head_flops_per_position": 1073741824,
+  "attention_flops_per_query_key_pair": 557056,
+  "transition_bmm_flops_per_nemotree_round": 1032192
+}
